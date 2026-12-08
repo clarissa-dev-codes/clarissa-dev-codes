@@ -1,76 +1,273 @@
-# Hi there, I'm Clarissa Edwards 👋 
+# Clarissa Edwards
 
-### 👩‍💻 Software Engineering Student | Backend Development
-I am a Software Engineering student focused on building robust backend solutions. I'm currently expanding my expertise in **Python** and **C++**, with a growing interest in **AWS** and scalable infrastructure. 
+Computer Engineering Student | Software Developer | Security, Systems, and Developer Tools
 
-- 🔭 **Currently:** Developing personal projects and coursework at The University of Alabama in Huntsville.
-- 🌱 **Learning:** Deepening my knowledge of C++ and advanced Python patterns.
-- 💬 **Ask me about:** My data tracking projects or my latest project ideas!
-- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/clarissa-edwards/)
+I am a Computer Engineering student at the University of Alabama in Huntsville with a passion for software engineering, cybersecurity, systems programming, and developer productivity tooling.
 
----
+Most of my work falls into four primary areas:
 
-## 🛠️ Tech Stack & Tools
-### 💻 Programming Languages
-* **Core Proficiency:** C++ | Python
-* **Currently Learning:** JavaScript
-* **Web Basics:** HTML5 | CSS3
+- Developer Tools & Productivity Software
+- Cybersecurity & Static Analysis
+- Systems Programming & Linux Utilities
+- Local-First AI & Automation Platforms
 
-### 🧰 Software & Tools
-* **IDEs / Editors:** VS Code | Visual Studio | PyCharm
-* **Version Control:** Git | GitHub
-* **Operating System:** Windows | Linux
-
----
-### Extensions that are live on Marketplace
-#### [DevDucky](https://marketplace.visualstudio.com/items?itemName=clarissa-dev-codes.ducky-time-tracker-and-focus-companion)
-
-#### [Git Mistake Tracker](https://marketplace.visualstudio.com/items?itemName=clarissa-dev-codes.git-mistake-tracker)
-
-#### [Code Project Tracker](https://marketplace.visualstudio.com/items?itemName=clarissa-dev-codes.code-project-tracker)
-
----
-### 🌟 Featured Live Webpages and Repos
-#### [Astronomy Picture of the Day (APOD)](https://github.com/clarissa-dev-codes/Astronomy-Picture-of-the-Day-API)
-* [Link to live page](https://clarissa-dev-codes.github.io/Astronomy-Picture-of-the-Day-API/)
-
-#### [Engineering Log made with Vercel with Handshake Mission](https://github.com/clarissa-dev-codes/clarissa-engineering-log)
-* [Link to the page](https://clarissa-engineering-log.vercel.app/)
-
-#### [Torchwood Themed Asteroid Tracker](https://github.com/clarissa-dev-codes/torchwood-tracker)
-* [Link to live page](https://clarissa-dev-codes.github.io/torchwood-tracker/)
+I enjoy solving complex technical problems, learning new technologies, and building practical software that improves workflows for developers and end users.
 
 ---
 
-### 🌟 Featured Projects
+## Current Projects
 
-#### 🛠️ [Coding Projects Manager (C++)](https://github.com/clarissa-dev-codes/Coding-Project-Manager) `C++`
-* A lightweight, terminal-based CLI utility designed to track and organize multiple active repositories.
-* Developed independently to master C++ environment configuration and project workflows inside VS Code.
+### Project L.U.N.A. (Local User Network Assistant)
 
-#### 📊 [Livestock Tracker (C++)](https://github.com/clarissa-dev-codes/LivestockTracker)`C++` | `Makefile` | `Linux`
-* **University Final Project:** Engineered a file-based CRUD database system utilizing object-oriented C++ to track livestock metrics and farm operations.
-* **Cross-Platform Engineering:** Researched and resolved Windows/Linux text file formatting conflicts by embedding an automated data-conversion routine directly into the `Makefile`.
-* **Technical Implementation:** Managed data persistence via robust file I/O operations, text parsing, and dynamic state updates (e.g., animal status changes, sales tracking, and health logs).
+A cross-platform desktop automation platform built around a modular, AI-agnostic architecture.
 
-#### [Daily Habit & Task Tracker](LINK) `JavaScript` | `CSS3` | `HTML5`
-* **Local-First Web Application:** Engineered a responsive productivity dashboard that tracks and logs real-time completion states for daily habits.
-* **Persistent Architecture:** Implemented secure user-data persistence locally inside the browser's hardware layer using the flat string serialization of the `localStorage` engine.
-* **Dynamic Interface Optimization:** Built real-time calculation filters to update task metrics instantaneously in the viewport, leveraging modular DOM construction and full keyboard event listeners for seamless navigation.
-[Live Demo here](https://clarissa-dev-codes.github.io/Habit-Tracker/)
+Key features include:
 
-> *View my full repository history for additional active builds, including **Cow Tracker (C++)**, **Password Manager (Python)**, and web experiments like **My Chrome Pet**.*
+- Cross-platform support (Windows, Linux, and macOS)
+- Local-first operation
+- Operating-system automation
+- Live system telemetry
+- Modular AI integration
+- User-configurable command routing
 
----
+Repository:
 
-### 📚 Learning Labs & Tutorials
-* [30 Days of Python Challenge (In Progress)](https://github.com/clarissa-dev-codes/30DaysofPythonChallenge)
-* Machine Learning & Automation exploration ([MyFirstMLProjectTutorial](https://github.com/clarissa-dev-codes/MyFirstMLProjectTutorial), [Ad Blocker Tutorial](https://github.com/clarissa-dev-codes/Simple_Ad_Blocker_Tutorial))
+https://github.com/clarissa-dev-codes/Project_LUNA
 
 ---
 
-### ⚡ Beyond the Code
-When I'm not at the keyboard, you can find me:
-- 🐎 **Competing:** I ride and compete in **Equestrian Western Cutting**.
-- 🚜 **Farming:** Managing my small goat herd and working on growing it at Certembe Farms.
-- 💬 **Pronouns:** She/Her
+### Secret Shield
+
+A Rust-based static secret scanner designed to detect exposed credentials before they reach source control.
+
+Current capabilities include:
+
+- Regular-expression detection
+- Shannon entropy analysis
+- Credential redaction
+- JSON diagnostics
+- Shared-core architecture
+
+Repository:
+
+https://github.com/clarissa-dev-codes/secret-shield
+
+---
+
+## Published Software
+
+### Coding Project Tracker
+
+Visual Studio Code extension providing integrated Kanban boards and project management directly inside VS Code.
+
+Marketplace:
+
+https://marketplace.visualstudio.com/items?itemName=clarissa-dev-codes.code-project-tracker
+
+Repository:
+
+https://github.com/clarissa-dev-codes/code-project-tracker
+
+---
+
+### DevDucky
+
+A VS Code extension designed to track coding activity, focus sessions, and development productivity.
+
+Marketplace:
+
+https://marketplace.visualstudio.com/items?itemName=clarissa-dev-codes.ducky-time-tracker-and-focus-companion
+
+Repository:
+
+https://github.com/clarissa-dev-codes/Time-Tracker-Status-Bar-Extension
+
+---
+
+### Git Mistake Tracker
+
+A VS Code extension that helps developers identify and learn from common Git workflow mistakes.
+
+Marketplace:
+
+https://marketplace.visualstudio.com/items?itemName=clarissa-dev-codes.git-mistake-tracker
+
+Repository:
+
+https://github.com/clarissa-dev-codes/git-mistake-tracker
+
+---
+
+## Featured Engineering Projects
+
+### Enigma Historical Simulator & Turing-Welchman Bombe
+
+**C++17 | OpenMP | Cryptography**
+
+Historically accurate simulation of the WWII Enigma cipher machine paired with a multithreaded Turing-Welchman Bombe cryptanalysis engine.
+
+Repository:
+
+https://github.com/clarissa-dev-codes/enigmamachine
+
+Highlights:
+
+- Enigma I, M3, and M4 simulation
+- Historical wiring implementation
+- OpenMP parallel cryptanalysis
+- Breadth-first search deduction engine
+- Interactive and command-line operation
+
+---
+
+### Linux Auto Folder Organizer
+
+**C++17 | Linux | Inotify**
+
+A lightweight Linux utility that automatically categorizes downloaded files using kernel-level filesystem events.
+
+Repository:
+
+https://github.com/clarissa-dev-codes/file-organizers
+
+Highlights:
+
+- Event-driven architecture
+- Native Linux inotify integration
+- Automatic file categorization
+- Collision prevention safeguards
+
+---
+
+### Livestock Tracker
+
+**C++ | File Persistence | Linux**
+
+Repository:
+
+https://github.com/clarissa-dev-codes/LivestockTracker
+
+A livestock-management system featuring CRUD operations, file persistence, inventory tracking, and Linux/Windows compatibility workflows.
+
+---
+
+### Goat Herd Manager
+
+**C++ | Agricultural Software**
+
+Repository:
+
+https://github.com/clarissa-dev-codes/GoatHerdManager
+
+A livestock-management application focused on herd tracking, operational workflows, and agricultural record management.
+
+---
+
+## Web Applications
+
+### Astronomy Picture of the Day
+
+Repository:
+
+https://github.com/clarissa-dev-codes/Astronomy-Picture-of-the-Day-API
+
+Live Site:
+
+https://clarissa-dev-codes.github.io/Astronomy-Picture-of-the-Day-API/
+
+---
+
+### Torchwood Tracker
+
+Repository:
+
+https://github.com/clarissa-dev-codes/torchwood-tracker
+
+Live Site:
+
+https://clarissa-dev-codes.github.io/torchwood-tracker/
+
+A Doctor Who and Torchwood-themed NASA asteroid tracking application.
+
+---
+
+### Clarissa Engineering Log & Portfolio
+
+Repository:
+
+https://github.com/clarissa-dev-codes/clarissa-engineering-log
+
+Live Site:
+
+https://clarissa-engineering-log.vercel.app/
+
+---
+
+## Technical Learning
+
+Currently focused on:
+
+- Major League Hacking (MLH) Global Hack Week
+- Advent of Code 2026
+- The Odin Project Foundations Path
+- Cybersecurity Fundamentals
+- Systems Programming
+- Linux Administration
+- AI-Assisted Development Workflows
+
+---
+
+## Technical Skills
+
+### Languages
+
+- C++
+- Python
+- Rust
+- TypeScript
+- JavaScript
+- SQL
+
+### Systems & Infrastructure
+
+- Linux
+- Redis
+- Windows Recovery
+- System Automation
+- Filesystem Monitoring
+
+### Development
+
+- Git
+- GitHub
+- Visual Studio Code
+- Visual Studio
+- REST APIs
+- JSON
+- Object-Oriented Programming
+- CLI Development
+
+### Web
+
+- HTML5
+- CSS3
+- React
+- Next.js
+- Tailwind CSS
+- Vercel
+
+---
+
+## Connect
+
+LinkedIn:
+
+https://www.linkedin.com/in/clarissa-edwards-107376396/
+
+GitHub:
+
+https://github.com/clarissa-dev-codes
+
+---
+
+*"The best way to learn a technology is to build something with it."*
