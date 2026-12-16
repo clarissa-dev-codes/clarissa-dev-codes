@@ -202,6 +202,17 @@ Live Site:
 https://clarissa-engineering-log.vercel.app/
 
 ---
+## Handshake Project: 2026 Engineering Wrapped
+
+2026 was the year I stopped wondering whether I belonged in tech and started building proof that I do.
+
+This interactive Spotify Wrapped-inspired experience tells the story of my year through software engineering projects, published VS Code extensions, cybersecurity work, open-source participation, AI learning, and technical milestones.
+
+**Live Demo:** https://clarissa-dev-codes.github.io/2026-Wrapped/
+
+**Repository:** https://github.com/clarissa-dev-codes/2026-Wrapped
+
+---
 
 ## Technical Learning
 
